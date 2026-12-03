@@ -1,0 +1,56 @@
+:root {
+  /* Palette - Obsidian Slate, Warm Amber Gold & Precision Electric Blue */
+  --bg-obsidian: #0b0f17;
+  --bg-slate-900: #111827;
+  --bg-slate-800: #172030;
+  --bg-slate-700: #1e293b;
+  --bg-ivory: #f7f8fb;
+  --bg-white: #ffffff;
+  --bg-muted-light: #eef2f6;
+
+  --accent-amber: #e59a24;
+  --accent-amber-bright: #f59e0b;
+  --accent-amber-soft: rgba(245, 158, 11, 0.14);
+  --accent-cyan: #38bdf8;
+  --accent-cyan-soft: rgba(56, 189, 248, 0.12);
+  --accent-emerald: #10b981;
+
+  /* Text Tokens */
+  --text-light-primary: #f8fafc;
+  --text-light-secondary: #cbd5e1;
+  --text-light-muted: #94a3b8;
+
+  --text-dark-primary: #0f172a;
+  --text-dark-secondary: #334155;
+  --text-dark-muted: #64748b;
+
+  /* Borders */
+  --border-dark: rgba(148, 163, 184, 0.16);
+  --border-dark-strong: rgba(245, 158, 11, 0.35);
+  --border-light: #e2e8f0;
+  --border-light-strong: #cbd5e1;
+
+  /* Typography */
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 50px rgba(2, 6, 23, 0.28);
+  --shadow-glow-amber: 0 8px 26px rgba(245, 158, 11, 0.28);
+
+  /* Layout */
+  --container-max: 1220px;
+  --header-height: 76px;
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+

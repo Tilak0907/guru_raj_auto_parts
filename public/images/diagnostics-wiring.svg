@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1A2538"/>
+      <stop offset="100%" stop-color="#090D14"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="45%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="50%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+  <!-- Floor shadow -->
+  <ellipse cx="400" cy="410" rx="220" ry="26" fill="#020617" opacity="0.7"/>
+  <!-- ECU Unit -->
+  <rect x="135" y="135" width="240" height="220" rx="18" fill="#1E293B" stroke="url(#metal)" stroke-width="3"/>
+  <rect x="155" y="155" width="200" height="180" rx="10" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <!-- Cooling fins -->
+  <g stroke="#475569" stroke-width="4" stroke-linecap="round">
+    <line x1="175" y1="178" x2="335" y2="178"/>
+    <line x1="175" y1="194" x2="335" y2="194"/>
+    <line x1="175" y1="210" x2="335" y2="210"/>
+    <line x1="175" y1="226" x2="335" y2="226"/>
+  </g>
+  <rect x="180" y="252" width="150" height="62" rx="8" fill="#172030" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="205" cy="283" r="8" fill="#10B981"/>
+  <rect x="225" y="273" width="84" height="7" rx="3.5" fill="#FBBF24"/>
+  <rect x="225" y="288" width="58" height="6" rx="3" fill="#64748B"/>
+  <!-- Wiring Loom & Connectors -->
+  <path d="M375 200 C450 200 470 155 550 155" stroke="#EF4444" stroke-width="8" stroke-linecap="round"/>
+  <path d="M375 225 C460 225 470 205 550 205" stroke="#F59E0B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M375 250 C465 250 475 255 550 255" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+  <path d="M375 275 C460 275 475 305 550 305" stroke="#10B981" stroke-width="8" stroke-linecap="round"/>
+  <path d="M375 300 C450 300 470 350 550 350" stroke="#CBD5E1" stroke-width="7" stroke-linecap="round"/>
+  <!-- Heat-shrink collar -->
+  <rect x="425" y="185" width="42" height="130" rx="10" fill="#0B0F17" stroke="#F59E0B" stroke-width="2.5"/>
+  <!-- Weatherproof Deutsch Plug -->
+  <rect x="545" y="125" width="125" height="255" rx="14" fill="#1E293B" stroke="url(#metal)" stroke-width="2.5"/>
+  <g fill="#F59E0B">
+    <rect x="568" y="148" width="28" height="16" rx="3"/>
+    <rect x="568" y="198" width="28" height="16" rx="3"/>
+    <rect x="568" y="248" width="28" height="16" rx="3"/>
+    <rect x="568" y="298" width="28" height="16" rx="3"/>
+    <rect x="568" y="342" width="28" height="16" rx="3"/>
+  </g>
+  <rect x="615" y="155" width="34" height="196" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <!-- Signal Wave Accent -->
+  <path d="M120 432 H680" stroke="url(#cyanGlow)" stroke-width="2"/>
+  <path d="M310 432 L332 432 L344 402 L358 456 L372 414 L384 432 L490 432" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
